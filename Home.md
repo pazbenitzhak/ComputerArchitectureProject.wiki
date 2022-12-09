@@ -21,4 +21,6 @@ Memory - will save all memory -> Int32 array [4096]. It will keep the memory var
 Registers - 16 Floating Point registers. Each one is 32-bit floating point so MSB is the sign bit, the 8 the right to its right are exponent and the remaining 23 are 'mentissa'. Will also contain the register results status array (length 16).
 
 
-FIND DATA STRUCTURE FOR all memory
+For representing the data we'll use C's float data structure, as it fits the project's demands.
+Useful resources: https://www.cs.yale.edu/homes/aspnes/pinewiki/C(2f)FloatingPoint.html
+https://www.tutorialspoint.com/float-and-double-in-c
