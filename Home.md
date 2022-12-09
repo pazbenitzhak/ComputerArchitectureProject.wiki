@@ -23,4 +23,5 @@ Registers - 16 Floating Point registers. Each one is 32-bit floating point so MS
 
 For representing the data we'll use C's float data structure, as it fits the project's demands.
 Useful resources: https://www.cs.yale.edu/homes/aspnes/pinewiki/C(2f)FloatingPoint.html
+
 https://www.tutorialspoint.com/float-and-double-in-c
